@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Theme -->
+    <style name="Theme.GowthamiInfoApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary colors -->
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Background color -->
+        <item name="android:windowBackground">@android:color/white</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">#3700B3</item>
+
+    </style>
+
+</resources>

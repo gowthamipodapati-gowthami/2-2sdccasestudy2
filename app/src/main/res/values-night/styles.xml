@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Dark Theme -->
+    <style name="Theme.GowthamiInfoApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Dark mode primary colors -->
+        <item name="colorPrimary">#BB86FC</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#000000</item>
+
+        <!-- Dark background -->
+        <item name="android:windowBackground">#121212</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">#121212</item>
+
+    </style>
+
+</resources>
